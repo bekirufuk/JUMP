@@ -1,4 +1,4 @@
-# JUMP — A $2^3$ Factorial Mockperiment
+# JUMP — A Mockperiment
 
 *Can screaming at the top of your lungs compensate for jumping forward blindfolded with your hands tied behind your back?*
 
@@ -6,7 +6,7 @@
 
 ---
 
-## Experimental Design ($2 \times 2 \times 2$ Full Factorial, $N = 80$)
+## Experimental Design ($N = 80$)
 
 To isolate treatment effects from inter-subject athleticism and environmental drift, a single jumper executed **80 standing forward jumps** in randomized order (`jump id` `0`–`79`, 10 replicates per cell) across three binary factors:
 
